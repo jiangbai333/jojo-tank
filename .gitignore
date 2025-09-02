@@ -1,0 +1,72 @@
+# Build directories
+/build/
+/bin/
+/obj/
+/out/
+/cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.ncb
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# CLion
+.idea/
+
+# Mac / Linux
+.DS_Store
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Object files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.d
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Logs
+*.log
+
+# SDL runtime/cache
+*.bmp
+*.png
+*.wav
+*.ttf
+
+# Ignore your local config files
+config.json
