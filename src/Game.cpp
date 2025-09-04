@@ -1,6 +1,7 @@
 #include <SDL2/SDL.h>
 #include <iostream>
 #include "Game.h"
+#include "PlayGroundRender.h"
 
 // 小球结构体
 struct Ball {
@@ -27,6 +28,8 @@ void Game::run() {
 
     SDL_Window* window = this->InitWindow();
     SDL_Renderer* renderer = this->InitRenderer(window);
+
+    PlayGroundRender playGroundRender(renderer);
 
     // 初始化小球
     Ball ball = {WINDOW_WIDTH / 2, WINDOW_HEIGHT / 2, 25, 0, 0};
@@ -66,9 +69,7 @@ void Game::run() {
         if (ball.y - ball.radius < 0) ball.y = ball.radius;
         if (ball.y + ball.radius > WINDOW_HEIGHT) ball.y = WINDOW_HEIGHT - ball.radius;
 
-        // 渲染背景
-        SDL_SetRenderDrawColor(renderer, 50, 150, 200, 255); // 蓝色背景
-        SDL_RenderClear(renderer);
+        playGroundRender.render();
 
         // 渲染小球
         SDL_SetRenderDrawColor(renderer, 255, 0, 0, 255); // 红色小球
